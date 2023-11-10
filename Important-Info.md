@@ -14,4 +14,4 @@ That is all you need to know, so have fun.
 
 ***
 
-> P.S. You can't scroll in the list of pages on the sidebar. I will make a tutorial on how to code it soon. If I don't, remind me in the Issues tab.
+P.S. You can't scroll in the list of pages on the sidebar. I will make a tutorial on how to code it soon. If I don't, **remind me in the Issues tab**.
