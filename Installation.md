@@ -9,3 +9,6 @@ This guide will show you how to create your own simple docs.
 2. Go to `https://turbowarp.org/editor?size=640x360`
 3. Go to File > Load from your commputer
 4. Select 'docs.sb3'.
+5. Find this string in the 'Backdrops' and change it to your GitHub pages ID.
+![Guide Image](https://imaginegamestech.github.io/DocsTemplate/wikisrc/IMG_4597.jpeg)
+6. Click into 'text' and go into the 'Costumes' tab.
