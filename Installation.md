@@ -26,6 +26,8 @@ This guide will show you how to create your own simple docs.
 * The name of a costume is the name of the Markdown file in the '/docs/' directory in the repository root. INCLUDE THE `.md`
 * Click on the text and press the ![text button](https://imaginegamestech.github.io/DocsTemplate/wikisrc/textbutton.jpeg) button to edit it.
 
+> WHEN YOU ARE FINISHED, GO TO File > Save to your computer OR YOU MAY LOSE ALL YOUR WORK!
+
 ## Step 4 - Compiling
 1. Go to File > Package project.
 2. Scroll down to the bottom and make sure your 'Enviroment' setting matches this.
