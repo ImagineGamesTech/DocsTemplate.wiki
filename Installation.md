@@ -22,4 +22,12 @@ This guide will show you how to create your own simple docs.
 * You can duplicate items by Right-Clicking one of the costumes and clicking 'Duplicate'.
 * DO NOT DELETE THE BLANK COSTUME
 * The name of a costume is the name of the Markdown file in the '/docs/' directory in the repository root. INCLUDE THE `.md`
-* Click on the text and press the ![Guide Image](https://imaginegamestech.github.io/DocsTemplate/wikisrc/textbutton.jpeg) button to edit it.
+* Click on the text and press the ![text button](https://imaginegamestech.github.io/DocsTemplate/wikisrc/textbutton.jpeg) button to edit it.
+
+## Step 4 - Compiling
+1. Go to File > Package project.
+2. Scroll down to the bottom and make sure your 'Enviroment' setting matches this.
+![Enviroment Settings](https://imaginegamestech.github.io/DocsTemplate/wikisrc/packagersettings1.jpeg)
+
+
+
